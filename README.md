@@ -110,7 +110,7 @@ If not deployed, run locally with the steps above. To deploy free: push to GitHu
 
 ## Demo Video (Mandatory)
 
-**YouTube Link:** `ADD-YOUR-YOUTUBE-LINK-HERE`
+**YouTube Link:** https://youtu.be/gJ2AWrjVNSU
 
 The video shows: choosing a condition, entering vitals, the risk gauge and SHAP explanation, the AI assistant, the model comparison page and the PDF download.
 
