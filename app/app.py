@@ -212,6 +212,22 @@ html, body, [class*="css"], .stApp {font-family: 'Inter', system-ui, sans-serif;
 header[data-testid="stHeader"] {background: transparent;}
 .stApp {background: radial-gradient(900px 500px at 85% -5%, rgba(20,184,166,.16), transparent 60%),
         radial-gradient(800px 500px at -5% 10%, rgba(59,91,219,.14), transparent 60%), #0a1428;}
+        /* ---------- text visibility fix ---------- */
+.stApp {color: #e2e8f0;}
+[data-testid="stWidgetLabel"], [data-testid="stWidgetLabel"] p,
+[data-testid="stWidgetLabel"] label, [data-testid="stSlider"] label,
+[data-testid="stSlider"] p, [data-testid="stTextInput"] label,
+[data-testid="stSelectbox"] label, [data-testid="stNumberInput"] label,
+[data-testid="stCaptionContainer"], [data-testid="stExpander"] summary p,
+[data-testid="stTooltipIcon"] {color: #e2e8f0 !important;}
+[data-testid="stSliderThumbValue"] {color: #5eead4 !important;}
+[data-testid="stSliderTickBarMin"], [data-testid="stSliderTickBarMax"] {color: #94a3b8 !important;}
+section[data-testid="stSidebar"] [role="radiogroup"] label,
+section[data-testid="stSidebar"] [role="radiogroup"] label p,
+section[data-testid="stSidebar"] [role="radiogroup"] label div {color: #e2e8f0 !important;}
+[data-testid="stBaseButton-secondary"], [data-testid="stBaseButton-secondary"] p {color: #e8eefb !important;}
+[data-testid="stBaseButton-secondary"] {background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.16);}
+[data-testid="stBaseButton-primary"], [data-testid="stBaseButton-primary"] p {color: #04201d !important;}
 .block-container {padding: 1.4rem 2.2rem 2rem; max-width: 1280px;}
 @keyframes fadeUp {from {opacity: 0; transform: translateY(14px);} to {opacity: 1; transform: none;}}
 @keyframes flow {0%,100% {background-position: 0% 50%;} 50% {background-position: 100% 50%;}}
