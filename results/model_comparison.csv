@@ -1,0 +1,10 @@
+Disease,Model,Accuracy,Precision,Recall,F1-Score,AUC-ROC,CV AUC (5-fold)
+Diabetes,Logistic Regression,0.7143,0.5833,0.6481,0.614,0.8081,0.8438
+Diabetes,Random Forest,0.7143,0.5714,0.7407,0.6452,0.8126,0.8342
+Diabetes,XGBoost,0.7273,0.5833,0.7778,0.6667,0.8148,0.8289
+Heart Disease,Logistic Regression,0.8033,0.7692,0.9091,0.8333,0.8755,0.8913
+Heart Disease,Random Forest,0.8361,0.7805,0.9697,0.8649,0.9156,0.8956
+Heart Disease,XGBoost,0.7869,0.7632,0.8788,0.8169,0.8582,0.8781
+Liver Disease,Logistic Regression,0.7009,0.9138,0.6386,0.7518,0.8313,0.7169
+Liver Disease,Random Forest,0.7436,0.7849,0.8795,0.8295,0.7787,0.7253
+Liver Disease,XGBoost,0.7094,0.7753,0.8313,0.8023,0.7477,0.7223
