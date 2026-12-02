@@ -102,7 +102,7 @@ export ANTHROPIC_API_KEY="your-key"
 
 ## Deployment
 
-**Live Demo URL:** `ADD-YOUR-LINK-HERE` *(optional; delete this line if not deployed)*
+**Live Demo URL:** (https://explainable-multi-disease-risk-platform-neendylrn2rbv9azokwxbe.streamlit.app/)
 
 If not deployed, run locally with the steps above. To deploy free: push to GitHub, open share.streamlit.io, choose this repo with main file `app/app.py`, and add `ANTHROPIC_API_KEY` under app secrets if you want the AI assistant.
 
